@@ -7,4 +7,21 @@ console.log("El valor del producto es: " + valorProducto);
 let valorDedomicilio = 12000;  
 console.log("El valor del domicilio es: " + valorDedomicilio);
 console.log("El valor total a pagar es: " + (valorProducto + valorDedomicilio));
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
